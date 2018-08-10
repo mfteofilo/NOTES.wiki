@@ -1,22 +1,12 @@
 # KAYA CREDIT
 ------------------------------------
-[Borrower Portal](http://kayacredit.com)
-------------------------------------
-The borrower portal is a web application used to search and apply for loan offers from different lender.
-In order to apply for a loan, borrower is required to input his/her personal, employment and financial information. Borrower may also upload images for his/her supporting documents.
 
-**Test Account**
+KayaCredit is the Philippines' first credit scoring service giving the vast majority of unbanked but economically active Filipinos quick and convenient access to personal and small business loans.
+KayaCredit also enables partner lenders with a better way to find qualified and responsible borrowers.
 
-Mobile number: 9234432441
+Using state of the art artificial intelligence, KayaCredit analyzes behavioral and transaction data from various sources - prepaid top ups, remittances, bills payments, insurance premiums, loan amortizations and social media - to predict a borrower's financing needs and repayment behavior and to provide "instant and continuous" underwriting information for partner lenders.
 
-Password     : password123
+Through the KayaCredit lender platform, qualified borrowers can quickly and conveniently access the appropriate loans from our partner lenders.
 
-------------------------------------
-[Lender Portal](https://lender.kayacredit.com/#/)
-------------------------------------
-**Test Account**
 
-Username     : Binhi-Lender
-
-Password     : password123
 
