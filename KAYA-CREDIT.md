@@ -79,7 +79,28 @@ Approved loan application <br> **Status:** Accepted | Congratulations [Name]! Yo
 Rejected loan application<br> **Status:** Rejected | Hello [Name]. We regret to inform you that your [Loan Product] application with reference number [Reference Number] <br> is not approved. You may try to apply again for a new loan in KayaCredit. Thank you.
 
 
+[Lender Portal](https://lender.kayacredit.com/#/)
+------------------------------------
 
+This portal was used by the registered lenders to view borrowers loan application who selected their offer.Lender portal allow lenders to decide if they will approve or decline the loan application.
+
+## OBJECTIVE
+To enables partner lenders with a better way to find qualified and responsible borrowers.
+
+
+## SCOPE
+
+**View Loan Application** <br>
+
+Lender portal has a dashboard where loan application of the borrower who availed their offer displayed. <br> 
+Loan application details contains loan summary of the applied loan, personal detail and uploaded supporting <br> documents of borrower,  and score description of borrowers' credit score.  
+<br>
+
+**Download Loan Application** <br>
+
+Lender was able to download loan application details in PDF format. The filename of the downloaded loan application is the application number itself. Downloaded PDF file contains Loan Summary , Personal Details, Score Description and Supporting Documents.
+
+**Approve loan application** <br>
 
 
 
