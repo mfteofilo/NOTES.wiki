@@ -1,6 +1,5 @@
 1. [[Home|Home]]
 1. [[Kaya Credit|KAYA-CREDIT]]
       1. [[Borrower Portal|KAYA-CREDIT#borrower-portal]]
-      1. [[Staging|Installation#staging]]
-         1. [[dot 8|Installation#dot-8]]
-      1. [[Kubernetes|Installation#kubernetes]]
+      1. [[Lender Portal|KAYA-CREDIT#lender-portal]]
+
