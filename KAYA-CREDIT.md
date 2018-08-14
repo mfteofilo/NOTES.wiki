@@ -79,6 +79,30 @@ Approved loan application <br> **Status:** Accepted | Congratulations [Name]! Yo
 Rejected loan application<br> **Status:** Rejected | Hello [Name]. We regret to inform you that your [Loan Product] application with reference number [Reference Number] <br> is not approved. You may try to apply again for a new loan in KayaCredit. Thank you.
 
 
+### USER'S MANUAL
+
+**Steps on creating borrower account**
+- [x] Go to www.kayacredit.com
+- [x] Enter mobile number. (eg: 9xxxxxxxxx)
+- [x] Click Apply for a Loan button
+> Note: An SMS containing verification code will be sent to the entered mobile number.
+- [x] Enter verification code 
+- [x] Fill out all fields on the initial sign up form
+- [x] Tick Terms & Conditions  and Privacy Policy
+- [x] Click Save and Continue button
+
+Borrower will be automatically login on the borrower portal after clicking Save and Continue button. <br> <br>
+
+**Steps on Applying for a loan**
+> Note: Borrower must complete their My Profile before applying for a loan.<br>
+My Profile contains Personal Info, Employment Info and Financial Info. <br>
+Supporting Documents is optional.
+- [x] Go to www.kayacredit.com
+- [x] Login account using registered mobile number and password
+- [x] Click Microfinance or Personal Loan
+- [x] 
+
+
 [Lender Portal](https://lender.kayacredit.com/#/)
 ------------------------------------
 
