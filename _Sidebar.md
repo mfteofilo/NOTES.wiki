@@ -4,5 +4,5 @@
       1. [[Users Manual|Borrower Portal manual]]
 1. [[Lender Portal|Lender Portal]]
       1. [[OBJECTIVE & SCOPE|Lender-Portal#objective]]
-      1. [[Users Manual|Borrower-Portal#users-manual]]
+
 
