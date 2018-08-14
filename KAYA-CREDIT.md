@@ -100,7 +100,25 @@ Supporting Documents is optional.
 - [x] Go to www.kayacredit.com
 - [x] Login account using registered mobile number and password
 - [x] Click Microfinance or Personal Loan
-- [x] 
+- [x] Fill out all fields
+- [x] Click "Search Offer" button <br>
+_Offers from different lenders that matched the entered Loan amount and loan duration will display._
+- [x] Click View Details button of the desired offer. <br>
+_Loan summary details will display_
+- [x] Tick Terms & Condition and Privacy Policy
+- [x] Click Apply Now button. <br>
+Once borrower click Apply Now button, an SMS notification will be sent to borrower.
+<br> 
+
+
+From: Kaya Credit <br>
+
+Hello Juan! Your Microfinance loan application <br>
+with reference number 1534229015644 <br>
+has been submitted to BINHI CAPITAL. Thank you.
+
+
+
 
 
 [Lender Portal](https://lender.kayacredit.com/#/)
