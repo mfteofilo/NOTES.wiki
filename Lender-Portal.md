@@ -13,7 +13,7 @@ To enables partner lenders with a better way to find qualified and responsible b
 **View Loan Application** <br>
 
 Lender portal has a dashboard where loan application of the borrower who availed their offer displayed. <br> 
-Loan application details contains loan summary of the applied loan, personal detail and uploaded supporting <br> documents of borrower,  and score description of borrowers' credit score.  
+Loan application details contains loan summary , personal details, supporting documents, and score <br>description of borrowers' credit score.  
 <br>
 
 
